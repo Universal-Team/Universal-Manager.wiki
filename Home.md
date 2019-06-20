@@ -2,7 +2,7 @@
 
 Here you can read Things About : 
 
-- Changelogs.
+- [Changelogs](https://github.com/Universal-Team/Universal-Manager/wiki/Universal-Manager-Changelogs)
 
 - Music Player.
 
