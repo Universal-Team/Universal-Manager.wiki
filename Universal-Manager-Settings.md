@@ -1,4 +1,4 @@
-Here can you find everything About the Settings from Universal-Manager.
+**Here can you find everything About the Settings from Universal-Manager.**
 
 ****
 **Music Modes** : Here you can set the Music Mode.
@@ -42,4 +42,6 @@ Here can you find everything About the Settings from Universal-Manager.
 
 - HIDDEN : Hide the Battery Percentage.
 
-- SHOWN : Show the Battery Percentage.****************
+- SHOWN : Show the Battery Percentage.
+
+****
