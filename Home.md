@@ -2,10 +2,10 @@
 
 Here you can read Things About : 
 
--> The Changelogs.
+- Changelogs.
 
--> The Music Player.
+- Music Player.
 
--> The Updater.
+- [Updater](https://github.com/Universal-Team/Universal-Manager/wiki/Universal-Manager-Settings)
 
--> The Settings.
+- Settings.
