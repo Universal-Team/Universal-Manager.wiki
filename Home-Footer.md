@@ -1,0 +1,1 @@
+You can see information about the Updater Screen here : [Updater](https://github.com/Universal-Team/Universal-Manager/wiki/Universal-Manager-Settings)
