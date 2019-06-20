@@ -8,4 +8,4 @@ Here you can read Things About :
 
 - [Updater](https://github.com/Universal-Team/Universal-Manager/wiki/Universal-Manager-Settings)
 
-- Settings.
+- [Settings](https://github.com/Universal-Team/Universal-Manager/wiki/Universal-Manager-Settings)
