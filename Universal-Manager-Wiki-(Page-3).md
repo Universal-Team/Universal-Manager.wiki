@@ -69,4 +69,12 @@ msg    Arg#1
 ```
 - ***Arg#1*** - Text to print on screen
 
+### mkdir
+- Creates a Folder.
+- **Usage**
+```js
+mkdir    Arg#1
+```
+- ***Arg#1*** - Path to the created Folder. 
+
 <h3><b>Continue to : <a href="https://github.com/Universal-Team/Universal-Manager/wiki/Universal-Manager-Wiki-(Page-4)">Settings</a></b></h3>
